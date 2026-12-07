@@ -1,0 +1,5 @@
+[flake8]
+max-line-length = 100
+docstring-convention = numpy
+style = numpy
+skip-checking-short-docstrings = False

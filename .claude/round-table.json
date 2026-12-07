@@ -1,0 +1,12 @@
+{
+  "herald": {"model": "haiku"},
+  "knights": [
+    {"name": "security", "agent": "knight-security", "seated": true, "model": "opus", "keywords": ["injection", "authentication", "authorization", "secrets", "crypto", "deserialization", "dependencies", "supply-chain"]},
+    {"name": "correctness", "agent": "knight-correctness", "seated": true, "model": "opus", "keywords": ["logic", "edge-cases", "error-handling", "concurrency", "tests"]},
+    {"name": "maintainability", "agent": "knight-maintainability", "seated": true, "model": "sonnet", "keywords": ["conventions", "readability", "comments", "docstrings", "dead-code", "structure"]},
+    {"name": "ui-ux", "agent": "knight-ui-ux", "seated": true, "model": "sonnet", "keywords": ["ui", "layout", "usability", "accessibility", "copy", "forms", "cli-output", "help-text"]},
+    {"name": "networking", "agent": "knight-networking", "seated": true, "model": "sonnet", "keywords": ["http", "api", "sockets", "tls", "timeouts", "retries", "dns", "protocols", "service-config"]},
+    {"name": "performance", "agent": "knight-performance", "seated": false, "model": "sonnet", "keywords": ["complexity", "hot-paths", "memory", "caching", "io"]},
+    {"name": "data", "agent": "knight-data", "seated": false, "model": "sonnet", "keywords": ["schemas", "migrations", "sql", "data-integrity", "pii", "privacy"]}
+  ]
+}

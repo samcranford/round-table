@@ -1,0 +1,13 @@
+[project]
+name = "round-table"
+version = "0.1.0"
+description = "Knights of the Round Table: Specialized agents for reviewing changes to code configurably"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "flake8", "flake8-docstrings", "pydoclint[flake8]"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
